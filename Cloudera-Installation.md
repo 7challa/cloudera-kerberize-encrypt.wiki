@@ -3,11 +3,12 @@
 ### Environment: 
 Cloudera Manager 5.8.3 Cloudera Distributed Hadoop 5.8.3 Install jdk8u131 (recommened at the time of this writing) on all the hosts involved in the cluster
 
-On the Cloudera Manager Server: Add the cloudera-manager.repo file to /etc/yum.repos.d with contents below [cloudera-manager] # Packages for Cloudera Manager, Version 5, on RedHat or CentOS 6 x86_64
+### On the Cloudera Manager Server: 
+Add the cloudera-manager.repo file to /etc/yum.repos.d with contents below [cloudera-manager] # Packages for Cloudera Manager, Version 5, on RedHat or CentOS 6 x86_64
 name=Cloudera Manager baseurl=https://archive.cloudera.com/cm5/redhat/6/x86_64/cm/5.8.3/ gpgkey =https://archive.cloudera.com/cm5/redhat/6/x86_64/cm/RPM-GPG-KEY-cloudera
 gpgcheck = 1
 
-yum install "cloudera-*"
+> yum install "cloudera-*"
 
 Setup the MySQL: CREATE DATABASE scm_lab; CREATE USER 'scm_lab'@'%' IDENTIFIED BY 'scm_lab'; GRANT ALL ON scm_lab.* TO 'scm_lab'@'%'; FLUSH PRIVILEGES;
 
