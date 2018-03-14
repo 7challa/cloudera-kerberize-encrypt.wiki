@@ -45,4 +45,4 @@ On Cloudera Manager server update /etc/cloudera-scm-server/db.properties with th
 
 Create /usr/share/java directory on all nodes where you need to have connectivity to MySQL (scm,amon,rman,hivemetastore,oozie etc)
 
-Download MySQL JDBC jar from oracle website and rename the file as mysql-connector-java.jar
+Download MySQL JDBC jar from oracle website, copy it over to /usr/share/java and rename the file as mysql-connector-java.jar
