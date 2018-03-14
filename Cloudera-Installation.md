@@ -6,13 +6,13 @@ Cloudera Manager 5.8.3 Cloudera Distributed Hadoop 5.8.3 Install jdk8u131 (recom
 ### On the Cloudera Manager Server: 
 Add the cloudera-manager.repo file to /etc/yum.repos.d with contents below 
 
-...
+```
 [cloudera-manager] 
 name=Cloudera Manager 
 baseurl=https://archive.cloudera.com/cm5/redhat/6/x86_64/cm/5.8.3/ 
 gpgkey =https://archive.cloudera.com/cm5/redhat/6/x86_64/cm/RPM-GPG-KEY-cloudera
 gpgcheck = 1
-...
+```
 
 
 > yum install "cloudera-*"
