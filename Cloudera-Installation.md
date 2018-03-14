@@ -14,9 +14,9 @@ gpgkey =https://archive.cloudera.com/cm5/redhat/6/x86_64/cm/RPM-GPG-KEY-cloudera
 gpgcheck = 1
 ```
 
-
-> yum install "cloudera-*"
-
+```
+yum install "cloudera-*"
+```
 ### Setup the MySQL: 
 CREATE DATABASE scm_lab; 
 CREATE USER 'scm_lab'@'%' IDENTIFIED BY 'scm_lab'; 
