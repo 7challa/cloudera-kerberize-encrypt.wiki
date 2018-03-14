@@ -18,25 +18,28 @@ gpgcheck = 1
 yum install "cloudera-*"
 ```
 ### Setup the MySQL: 
+```
 CREATE DATABASE scm_lab; 
 CREATE USER 'scm_lab'@'%' IDENTIFIED BY 'scm_lab'; 
 GRANT ALL ON scm_lab.* TO 'scm_lab'@'%'; FLUSH PRIVILEGES;
-
+```
+```
 CREATE USER lab_hive@'%' IDENTIFIED BY 'lab_hive';
 GRANT ALL ON lab_metastore.* TO 'lab_hive'@'%';
 FLUSH PRIVILEGES;
-
-
+```
+```
 CREATE DATABASE lab_amon DEFAULT CHARACTER SET utf8;
 CREATE USER lab_amon@'%' IDENTIFIED BY 'lab_amon';
 GRANT ALL ON lab_amon.* TO 'lab_amon'@'%';
 FLUSH PRIVILEGES;
-
-
+```
+```
 CREATE DATABASE lab_rman DEFAULT CHARACTER SET utf8;
 CREATE USER lab_rman@'%' IDENTIFIED BY 'lab_rman';
 GRANT ALL ON lab_rman.* TO 'lab_rman'@'%';
 FLUSH PRIVILEGES;
+```
 
 On Cloudera Manager server update /etc/cloudera-scm-server/db.properties with the MySQL details (User/Pass/Host etc)
 
