@@ -22,6 +22,9 @@ kadmin.local <<EOJ
 ktadd -norandkey host/${name}
 EOF
 ```
+
+Note: Without norandkey, it modifies the existing principals and the keytabs will no longer be valid until the credentials are re-generated.
+ 
 where ${name} is the FQDN of the Master and Slave KDC.
 
 You can check the keys in the keytab by running the below command on the Master KDC. 
