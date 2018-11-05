@@ -19,7 +19,7 @@ where ${name} should be replaced with the host names of the Master and Slave KDC
 Extract the keys of Master and Slave KDCs to a keytab
 ```
 kadmin.local <<EOJ
-ktadd host/${name}
+ktadd -norandkey host/${name}
 EOF
 ```
 where ${name} is the FQDN of the Master and Slave KDC.
