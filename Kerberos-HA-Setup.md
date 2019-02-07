@@ -88,5 +88,5 @@ echo "KDC DB Propagation Ended @ `date +%Y-%m-%d" "%H:%M:%S`" >> $LOG_FILE
 
 ```
 Note: The following URL has some interesting tips for troubleshooting.
-[http://research.imb.uq.edu.au/~l.rathbone/ldap/kerberos.shtml](http://research.imb.uq.edu.au/~l.rathbone/ldap/kerberos.shtml)
+[Troubleshooting_Tips](http://research.imb.uq.edu.au/~l.rathbone/ldap/kerberos.shtml)
 ```
