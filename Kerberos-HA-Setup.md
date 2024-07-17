@@ -49,7 +49,11 @@ done
 where kdc_hosts.txt should contain both the master and slave KDC.
 
 kpropd.acl should only exist on the slave KDC's.
-kadmin may not run if there exists kpropd.acl file on the Master kDC.
+kadmin may not run if there exists kpropd.acl file on the Master kDC. You will get the below error upon starting kprop if kpropd.acl is missing. 
+
+```
+Assertion failed on job for kprop.service.
+```
 
 Check Services file if kprop is listed
 ```
