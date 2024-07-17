@@ -38,6 +38,8 @@ On the secondary KDC, start the kprop service
 service kprop start
 ```
 
+Copy everything under /var/kerberos/krb5kdc* on Primary KDC and dump it on the Secondary KDC.
+
 It may fail on the first if there is no /var/kerberos/krb5kdc/kpropd.acl. Create with the script below.
 ```
 for name in $(cat kdc_hosts.txt); do
